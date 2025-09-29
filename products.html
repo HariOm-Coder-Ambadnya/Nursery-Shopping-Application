@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Paradise Nursery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Paradise Nursery</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="category">
+      <h2>Indoor Plants</h2>
+      <div class="product">
+        <img src="img/fiddle_leaf.jpg" alt="Fiddle Leaf Fig">
+        <h3>Fiddle Leaf Fig</h3>
+        <p>$25</p>
+        <button onclick="addToCart('Fiddle Leaf Fig', 25)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="img/snake_plant.jpg" alt="Snake Plant">
+        <h3>Snake Plant</h3>
+        <p>$15</p>
+        <button onclick="addToCart('Snake Plant', 15)">Add to Cart</button>
+      </div>
+    </section>
+
+    <section class="category">
+      <h2>Flowering Plants</h2>
+      <div class="product">
+        <img src="img/orchid.jpg" alt="Orchid">
+        <h3>Orchid</h3>
+        <p>$30</p>
+        <button onclick="addToCart('Orchid', 30)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="img/peace_lily.jpg" alt="Peace Lily">
+        <h3>Peace Lily</h3>
+        <p>$20</p>
+        <button onclick="addToCart('Peace Lily', 20)">Add to Cart</button>
+      </div>
+    </section>
+
+    <section class="category">
+      <h2>Succulents</h2>
+      <div class="product">
+        <img src="img/aloe_vera.jpg" alt="Aloe Vera">
+        <h3>Aloe Vera</h3>
+        <p>$10</p>
+        <button onclick="addToCart('Aloe Vera', 10)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="img/jade_plant.jpg" alt="Jade Plant">
+        <h3>Jade Plant</h3>
+        <p>$12</p>
+        <button onclick="addToCart('Jade Plant', 12)">Add to Cart</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="cart.js"></script>
+</body>
+</html>
